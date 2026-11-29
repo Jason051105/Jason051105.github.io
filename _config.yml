@@ -55,9 +55,9 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "First Lastname"
+  name   : "Ng Cheuk Hang"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "My awesome biography constrained to a sentence or two goes here."
+  bio    : "Accounting and Finance student at HKU"
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"
