@@ -3,7 +3,16 @@ permalink: /about/
 title: "About"
 ---
 
-Hi, I'm Jason.
+# About Me
 
-I am an Accounting and Data Analytics student at HKU. My interests include data analytics, financial analysis, and machine learning.
+Hi, I'm Ng Cheuk Hang.
 
+I am a Bachelor of Business Administration in Accounting and Finance student at The University of Hong Kong with interests in data analytics, financial analysis, and machine learning.
+
+## Education
+
+### The University of Hong Kong
+
+**Bachelor of Business Administration in Accounting and Finance**
+
+Expected Graduation: **July 2027**
