@@ -3,8 +3,6 @@ permalink: /about/
 title: "About"
 ---
 
-# About Me
-
 Hi, I'm Jason.
 
 I am a Bachelor of Business Administration in Accounting and Finance student at The University of Hong Kong with interests in data analytics, financial analysis, and machine learning.
