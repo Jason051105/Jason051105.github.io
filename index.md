@@ -9,9 +9,7 @@ title: "Welcome"
 
 Hi, I'm Ng Cheuk Hang.
 
-I am a Bachelor of Business Administration in Accounting and Finance student at The University of Hong Kong.
-
-This website showcases my academic background and projects.
+I am a Bachelor of Business Administration in Accounting and Finance student at The University of Hong Kong. This website highlights my academic achievements, research projects, and interests in accounting, finance, and data analytics. Please explore the About and Projects pages to learn more about my work and experience.
 
 Please visit:
 
