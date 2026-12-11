@@ -56,7 +56,7 @@ plugins:
 
 author:
   name   : "Ng Cheuk Hang"
-  avatar : "/assets/images/bio-photo.jpg"
+  avatar : "/assets/images/profile.jpeg"
   bio    : "Accounting and Finance student at HKU"
   links:
     - label: "GitHub"
